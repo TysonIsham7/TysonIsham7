@@ -6,7 +6,7 @@ I build, research, and write about things that interest me.
 
 - A decentralized payroll continuity plan for a post-labor, pre-abundance world
 - A new programming language that compiles and proofs at runtime
-- A magnetic solution for manipulating plasma away from craft during atmospheric reentry
+- A magnetic solution for manipulating plasma away from craft during atmospheric reentry, worked out with a collaborator
 
 ## Featured
 
@@ -32,10 +32,7 @@ A git-backed Next.js site where all content is JSON and Markdown in the repo, so
 
 ## Research in progress (private for now)
 
-- **Parity:** a small language where checking a proof is one linear compiler pass, aimed at authorization logic. A hosted demo is planned.
 - **Watermark as authorization:** red-team rounds where forged text got past a gate that trusted a statistical AI-output watermark. Write-up coming.
-- **Magnetoshell:** a concept, worked out with a collaborator, that uses a spacecraft's cryogenic propellant to cool a superconducting coil. The coil moves reentry drag into a plasma volume tens of meters from the ship. Write-up coming.
-- A payroll-continuity proposal for a post-labor economy (book draft).
 
 ## Find me
 
