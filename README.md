@@ -1,12 +1,12 @@
 # TysonIsham7
 
-I build security tools, agent infrastructure, and small products. Most of the legwork is done by a team of AI agents, and I hold the approval gates.
+I build, research, and write about things that interest me.
 
-## How I build
+## Currently
 
-- **Grok Bot team.** I run several Grok Bots with separate jobs: chief of staff, ideas, research, and bookkeeping and ops for a short-term rental business. They hand work to each other through shared task boards. Nothing sends, ships, or merges without my yes.
-- **Grok CLI.** I use fresh Grok CLI sessions as independent testers. A session uses a new build the way a real user would, then writes a merge or no-merge verdict before I review the PR.
-- Every repo follows the same rules: PRs only, no secrets or machine details in commits, and a leak scan before anything private goes public.
+- A decentralized payroll continuity plan for a post-labor, pre-abundance world
+- A new programming language that compiles and proofs at runtime
+- A magnetic solution for manipulating plasma away from craft during atmospheric reentry
 
 ## Featured
 
